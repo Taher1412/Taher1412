@@ -10,7 +10,7 @@
 
 ### 👨‍🎓 About Me
 
-🎓 3rd-year Artificial Intelligence engineering student at [**ESPRIT, Tunisia.**](https://esprit.tn)  
+🎓 4th-year Artificial Intelligence engineering student at [**ESPRIT, Tunisia.**](https://esprit.tn)  
 🛠️ Passionate about **Machine Learning**, **NLP**, **Game Dev**, and **AI for good**.  
 🔭 Exploring intersections between **healthcare**, **education**, and **tech**.
 
