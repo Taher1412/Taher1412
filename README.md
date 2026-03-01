@@ -84,10 +84,10 @@
 
 | Achievement | Event | Date |
 |-------------|-------|------|
-| 🥇 **1st Place** | Bal des Projets — AIGIS (AI Online Safety Extension) | ESPRIT |
-| 🥉 **3rd Place** | AGROERA 2025 JEnovate Challenge — Agri3D | Dec 2025 |
-| 🏅 **Top 10 / 44 teams** | AIxCyber 2025 Hackathon — InvestIA | Oct 2025 |
-| 🌍 **Participant** | Hack-Nation Global AI Hackathon (MIT Sloan) — Praxis AI | Nov 2025 |
+| 🥇 **1st Place** | [Bal des Projets](https://www.facebook.com/share/v/1GkC5cuHeh/) — AIGIS (AI Online Safety Extension) | Jun 2025 |
+| 🥉 **3rd Place** | [AGROERA 2025 JEnovate Challenge](https://www.facebook.com/events/2287714738343501) — Agri3D | Dec 2025 |
+| 🏅 **Top 10 / 44 teams** | [AIxCyber 2025 Hackathon](https://www.facebook.com/events/1066896585313602) — InvestIA | Oct 2025 |
+| 🌍 **Participant** | [Hack-Nation Global AI Hackathon](https://hack-nation.ai) (MIT Sloan) — Praxis AI | Nov 2025 |
 | 🧠 **Participant** | AINS 2025 — AI National Summit (IEEE) | Jun 2025 |
 | 🎮 **Participant** | D-Clickathon 2024 (OIF) — MediLearn | Dec 2024 |
 | 💻 **Participant** | IEEEXtreme 17.0 Programming Competition | Oct 2023 |
